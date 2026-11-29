@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Hey!+I'm+Ahyan!;Frontend+Developer;Informatics+Student+%40+UPNVJ;Building+my+portfolio+one+project+at+a+time" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&height=60&lines=Hey!+I'm+Ahyan+Nubaid;I'm+a+Software+Engineer+%26+Developer" alt="Typing animation"/>
 </p>
 
 <hr/>
