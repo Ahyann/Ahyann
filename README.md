@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/B-bintang-jatuh.svg" width="100%" alt="banner"/>
+  <img src="./B-bintang-jatuh.svg" width="100%" alt="banner"/>
 </p>
 
 <p align="center">
