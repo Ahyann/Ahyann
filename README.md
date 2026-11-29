@@ -1,23 +1,27 @@
-<h1 align="center">Hey! I'm Ahyan!</h1>
-
 <p align="center">
-  <strong>Informatics Student at UPN Veteran Jakarta<br/>
-  Frontend Developer based in Jakarta, Indonesia</strong>
+  <img src="./assets/B-bintang-jatuh.svg" width="100%" alt="banner"/>
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/_ahyannn"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="36" alt="Instagram"/></a>
-  &nbsp;
-  <a href="https://tiktok.com/@_ahyannn"><img src="https://cdn.simpleicons.org/tiktok/white" height="32" alt="TikTok"/></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ahyan-n-369458374"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="36" alt="LinkedIn"/></a>
-  &nbsp;
-  <a href="mailto:ahyannubaid1003@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="36" alt="Gmail"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Hey!+I'm+Ahyan!;Frontend+Developer;Informatics+Student+%40+UPNVJ;Building+my+portfolio+one+project+at+a+time" alt="Typing animation"/>
 </p>
 
 <hr/>
 
+<p align="center">
+  <strong>Informatics Student based in Jakarta, Indonesia<br/>
+  Aspiring Frontend Developer</strong>
+</p>
+
+<p align="center">
+  <a href="https://instagram.com/_ahyannn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://tiktok.com/@_ahyannn"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+  <a href="https://www.linkedin.com/in/ahyan-n-369458374"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ahyannubaid1003@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+</p>
+
 <h2 align="center">Tech Stack</h2>
+<hr/>
 
 <h3>Front End</h3>
 <p align="left">
@@ -36,5 +40,3 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" height="48" alt="Tools"/>
 </p>
-
-<hr/>
