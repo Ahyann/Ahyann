@@ -38,10 +38,3 @@
 </p>
 
 <hr/>
-
-<h3>Organizations</h3>
-<p align="left">
-  <a href="https://github.com/USERNAME_ORG_VETERANTECH">
-    <img src="https://github.com/USERNAME_ORG_VETERANTECH.png" width="48" style="border-radius:8px" alt="Veteran Tech"/>
-  </a>
-</p>
