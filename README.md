@@ -44,7 +44,7 @@
 <h3 align="right">Dev Tools & AI</h3>
 <p align="right">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,postman,vercel,figma&theme=dark" height="48" alt="Tools"/>
-  <img src="LINK_GAMBAR_CLAUDE_CODE" height="48" alt="Claude Code"/>
+  <img src="https://cdn.simpleicons.org/claude/D97757" height="48" alt="Claude Code"/>
   <img src="https://cdn.simpleicons.org/githubcopilot/white" height="48" alt="GitHub Copilot"/>
   <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="48" alt="Gemini"/>
 </p>
